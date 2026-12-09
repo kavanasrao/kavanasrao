@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Physics, materials and scientific computing</title>
+  <desc id="desc">A dark navy scientific banner with a cyan crystal lattice and atomic orbital illustration.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071525"/>
+      <stop offset="0.55" stop-color="#102b43"/>
+      <stop offset="1" stop-color="#071525"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="orb">
+      <stop offset="0" stop-color="#a5f3fc" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+  <circle cx="980" cy="150" r="190" fill="url(#orb)"/>
+  <g opacity=".17" stroke="#a5f3fc" stroke-width="1">
+    <path d="M0 52H1200M0 104H1200M0 156H1200M0 208H1200M0 260H1200"/>
+    <path d="M80 0V320M160 0V320M240 0V320M320 0V320M400 0V320M480 0V320M560 0V320M640 0V320M720 0V320M800 0V320M880 0V320M960 0V320M1040 0V320M1120 0V320"/>
+  </g>
+  <g transform="translate(945 160)" fill="none" stroke="url(#glow)" stroke-width="2.2" opacity=".9">
+    <ellipse rx="150" ry="55" transform="rotate(28)"/>
+    <ellipse rx="150" ry="55" transform="rotate(-28)"/>
+    <ellipse rx="150" ry="55" transform="rotate(90)"/>
+    <circle r="8" fill="#a5f3fc" stroke="none"/>
+    <circle cx="135" cy="0" r="5" fill="#67e8f9" stroke="none"/>
+    <circle cx="-70" cy="-102" r="4" fill="#67e8f9" stroke="none"/>
+    <circle cx="0" cy="150" r="4" fill="#67e8f9" stroke="none"/>
+  </g>
+  <g stroke="#67e8f9" stroke-width="1.5" opacity=".42" fill="none">
+    <path d="M790 62l42 24 42-24 42 24 42-24 42 24 42-24"/>
+    <path d="M790 110l42 24 42-24 42 24 42-24 42 24 42-24"/>
+    <path d="M832 86v48m42-72v72m42-48v48m42-72v72m42-48v48"/>
+  </g>
+  <g fill="#dff8ff" opacity=".8">
+    <circle cx="720" cy="60" r="2"/><circle cx="760" cy="240" r="2"/><circle cx="1105" cy="50" r="2"/><circle cx="1150" cy="250" r="2"/>
+    <circle cx="690" cy="190" r="1.5"/><circle cx="1080" cy="290" r="1.5"/><circle cx="860" cy="275" r="1.5"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="76" y="112" font-size="19" letter-spacing="5" fill="#7dd3fc">PHYSICS · MATERIALS · COMPUTATION</text>
+    <text x="72" y="182" font-size="62" font-weight="700" fill="#f0f9ff">KAVANA S.</text>
+    <text x="76" y="224" font-size="23" fill="#c5d9e8">Solid-State Physics  |  Materials Science  |  Photonics</text>
+    <path d="M76 254H515" stroke="#38bdf8" stroke-width="3" opacity=".8"/>
+    <text x="76" y="282" font-size="15" letter-spacing="2" fill="#94a3b8">SCIENTIFIC CURIOSITY • ANALYTICAL THINKING</text>
+  </g>
+</svg>
