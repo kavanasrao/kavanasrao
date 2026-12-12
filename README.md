@@ -4,33 +4,40 @@
   <img src="assets/physics-banner.svg" alt="Kavana S. — Physics, Materials and Scientific Computing" width="100%" />
 
   <h1>KAVANA S.</h1>
-  <h3>PHYSICS · SOLID-STATE MATERIALS · SCIENTIFIC COMPUTING</h3>
-  <p><strong>M.Sc. Physics | Solid-State Physics specialisation · University of Mysore</strong></p>
+  <h3>PHYSICIST · MATERIALS PHYSICS · SCIENTIFIC COMPUTING & DATA ANALYSIS</h3>
+  <p><strong>Physicist | Materials Physics | Scientific Computing &amp; Data Analysis | Python | AI &amp; Machine Learning | Advanced Technologies</strong></p>
   <p><em>Observe deeply. Question everything. Understand beyond the obvious.</em></p>
   <p>Connecting physical principles, experimental observations and computational tools.</p>
 
   <a href="https://kavana-s-physics.hatchable.site"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-355B4A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/kavana-s-0759b3175/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://ks-kaval.medium.com/"><img src="https://img.shields.io/badge/MEDIUM-Read-222222?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://kavana-s-physics.hatchable.site/cv/"><img src="https://img.shields.io/badge/CURRICULUM_VITAE-View-8B7355?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Curriculum Vitae" /></a>
 </div>
 
 ---
 
 <div align="center">
-  <a href="#about">About</a> ·
+  <a href="#professional-summary">Summary</a> ·
   <a href="#physics--materials">Physics</a> ·
-  <a href="#featured-work">Featured work</a> ·
-  <a href="#technical-toolkit">Toolkit</a> ·
-  <a href="#experience">Experience</a>
+  <a href="#featured-work">Projects</a> ·
+  <a href="#experience">Experience</a> ·
+  <a href="#education">Education</a> ·
+  <a href="#publications">Publications</a> ·
+  <a href="#certifications">Certifications</a>
 </div>
 
-## About
+## Professional Summary
 
-I hold an **M.Sc. in Physics with a specialisation in Solid-State Physics** from the University of Mysore. My academic foundation includes condensed matter physics, quantum mechanics, solid-state materials and optical physics.
+I am a physicist with an **M.Sc. in Physics**, specialising in **Solid-State Physics**, and a professional background in software engineering, technical analysis and problem-solving. My academic interests include solid-state and condensed matter physics, crystal structures, semiconductor physics, optics, photonics and the physical properties of materials.
 
-My academic laboratory exposure includes **X-ray Diffraction (XRD), Scanning Electron Microscopy (SEM), spectroscopy and optical microscopy**.
+My academic laboratory exposure includes **X-ray Diffraction (XRD), Scanning Electron Microscopy (SEM), spectroscopy, optical microscopy, sample preparation and interpretation of experimental observations**.
 
-Alongside my physics background, I bring professional experience in software engineering, technical troubleshooting and Python-based data analysis. I use computational tools to investigate, process and communicate technical problems — with physics and materials science as my central interests.
+I bring over three years of professional experience across Python development, data analysis, debugging, troubleshooting and root-cause investigation. My experience includes developing backend APIs, evaluating AI-generated code and providing structured human feedback, and investigating software defects across interconnected components.
+
+I use scientific computing as a tool to explore physical problems. My projects include **PHYSICA-X**, a developing scientific workbench for crystal geometry and XRD analysis, and a computational study of black-body radiation using **Planck’s law**. I value clear technical communication and enjoy breaking down complex physics and engineering concepts into accessible explanations.
+
+I am interested in physics-led research and development, materials science, semiconductors, photonics, materials characterisation, scientific instrumentation and advanced technologies. I am open to international opportunities and relocation.
 
 ## Physics & Materials
 
@@ -40,84 +47,102 @@ Alongside my physics background, I bring professional experience in software eng
 | **Semiconductor Physics** | Semiconductor fundamentals and electronic materials |
 | **Optics & Photonics** | Optical physics, spectroscopy and light–matter interaction |
 | **Quantum Mechanics** | Quantum foundations and physical systems |
-| **Materials Characterisation** | XRD, SEM and interpretation of experimental observations |
+| **Materials Characterisation** | XRD, SEM, spectroscopy and interpretation of experimental observations |
 
-<sub>These are academic foundations and areas of interest; they are not a claim of professional research experience.</sub>
+<sub>These areas reflect my academic foundation, laboratory exposure and interests; they are not a claim of professional research experience in every field.</sub>
 
 ## Featured Work
 
 <div align="center">
 
-| **PHYSICA_X** | **Planck's Radiation Simulation** |
+| **PHYSICA-X** | **Planck’s Radiation Simulation** |
 |:--:|:--:|
 | <img src="https://img.shields.io/badge/SCIENTIFIC_SOFTWARE-Explore-355B4A?style=for-the-badge&logo=github&logoColor=white" alt="Scientific software" /> | <img src="https://img.shields.io/badge/COMPUTATIONAL_PHYSICS-Explore-A66B4D?style=for-the-badge&logo=python&logoColor=white" alt="Computational physics" /> |
-| A scientific workbench for forward modelling and analysis of experimental measurements. The current scope includes crystal geometry, powder reflections and local peak fitting. | A computational project based on **Planck's law of black-body radiation**. It calculates radiation intensity across selected wavelength and temperature ranges, stores generated data and explores results through regression analysis and visualisation. |
-| **Focus:** Crystal geometry · Powder reflections · Peak fitting | **Physics:** Black-body radiation · Planck's law · Wavelength and temperature dependence |
-| **[View PHYSICA_X →](https://github.com/kavanasrao/PHYSICA_X)** | **[View Planck project →](https://github.com/kavanasrao/planck-law-data-regression)** |
+| A developing scientific workbench for forward modelling and analysis of experimental measurements, with current scope including crystal geometry, powder reflections and local peak fitting. | A computational project based on **Planck’s law of black-body radiation**. It calculates radiation intensity across selected wavelength and temperature ranges, stores generated data and explores results through regression analysis and visualisation. |
+| **Focus:** Crystal geometry · Powder reflections · Peak fitting | **Physics:** Black-body radiation · Planck’s law · Wavelength and temperature dependence |
+| **[View PHYSICA-X →](https://github.com/kavanasrao/PHYSICA_X)** | **[View Planck project →](https://github.com/kavanasrao/planck-law-data-regression)** |
 
 </div>
 
 ## Technical Toolkit
 
-<div align="center">
+**Programming & Development**
+- Python, SQL, Bash, Linux, Git, GitHub, Docker
+- Working knowledge of C and C++
+- FastAPI, REST APIs, PostgreSQL
 
-**Programming & Data**
+**Scientific Computing & Data**
+- NumPy, Pandas, SciPy, Matplotlib
+- Data validation, regression analysis and scientific visualisation
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" alt="Matplotlib" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
+**Physics & Materials**
+- Solid-State Physics, Condensed Matter Physics, Semiconductor Physics
+- X-ray Diffraction (XRD), academic exposure to SEM, spectroscopy and optical microscopy
 
-**Engineering & Tools**
+**Engineering & Communication**
+- Software defect investigation, root-cause analysis and troubleshooting
+- Technical documentation, defect tracking and traceable records
+- Clear technical explanation and communication of complex scientific concepts
 
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-<img src="https://img.shields.io/badge/Root--cause_analysis-355B4A?style=flat-square" alt="Root-cause analysis" />
-<img src="https://img.shields.io/badge/Technical_documentation-A66B4D?style=flat-square" alt="Technical documentation" />
+## Experience
 
-**Academic Laboratory Exposure**
+### Freelance Python Developer · Self-employed
+**August 2026 – Present · Remote**
 
-<img src="https://img.shields.io/badge/XRD-355B4A?style=flat-square" alt="XRD" />
-<img src="https://img.shields.io/badge/SEM-355B4A?style=flat-square" alt="SEM" />
-<img src="https://img.shields.io/badge/Spectroscopy-355B4A?style=flat-square" alt="Spectroscopy" />
-<img src="https://img.shields.io/badge/Optical_microscopy-355B4A?style=flat-square" alt="Optical microscopy" />
+- Develop and maintain a modular backend for an e-commerce application using Python, FastAPI, PostgreSQL and Docker.
+- Design REST APIs for user authentication and shopping workflows, including product listings, inventory, carts and orders.
+- Define data models, add input validation and error handling, investigate backend issues by tracing requests, and manage code changes with Git and GitHub.
 
-</div>
+### Software Engineer for AI Training Data · G2i Inc.
+**July 2023 – July 2026**
 
-I am interested in using computation as a complement to physical reasoning: modelling, analysing datasets, visualising results and documenting observations clearly.
+- Evaluated AI-generated code across programming tasks by comparing logic and output with task requirements.
+- Identified bugs, incorrect behaviour and inefficient approaches; documented where and why code failed.
+- Turned findings into corrective prompts and structured human feedback to guide revised solutions.
 
-## Software & Engineering
+### System Engineer · Infosys
+**February 2022 – July 2023**
 
-My software engineering experience strengthens the way I approach technical problems: structured debugging, validation, data handling and clear documentation.
+- Investigated software defects across interconnected components, tracing symptoms and isolating likely sources of failure.
+- Documented findings and root causes in defect logs to maintain traceability from initial report through resolution.
+- Worked with quality and operations teams to prioritise defects, communicate findings and coordinate fixes.
 
-- **Programming & analysis:** Python, SQL, NumPy, Pandas
-- **Scientific visualisation:** Matplotlib
-- **Engineering practices:** Troubleshooting, root-cause analysis, validation and technical documentation
-- **Tools:** Linux, Git and GitHub
+### Student Ambassador · American Physical Society (APS)
+**July 2020 – January 2023**
 
-<details>
-  <summary><strong>More software projects — expand to explore</strong></summary>
+- Represented APS, promoting physics engagement, outreach and participation in APS activities.
+- Collaborated with students and the broader physics community while supporting physics education and professional development initiatives.
 
-  - [Chat Intelligence API](https://github.com/kavanasrao/Chat_Intelligence_API) — Python API project.
-  - [FitFlex](https://github.com/kavanasrao/FitFlex) — Flask-based fitness booking application.
-  - [Ecobin](https://github.com/kavanasrao/Ecobin) — waste-classification project.
+## Education
 
-  These projects demonstrate software and application development; they are separate from my physics coursework and laboratory exposure.
-</details>
+- **M.Sc. — Engineering Physics / Applied Physics**, JSS Academy of Higher Education & Research · August 2019 – November 2021. Solid-State Physics specialisation, as stated in my profile and current resume.
+- **B.Sc. — Physics, Chemistry and Mathematics**, Sahyadri Science College, Shimoga · July 2016 – May 2019.
+- Undergraduate project: application of fibre optics in medical endoscopy, under the supervision of Dr. Pramod.
 
-## Education & Experience
+## Professional Membership
 
-- **M.Sc. Physics — Solid-State Physics specialisation**, University of Mysore
-- **System Engineer — Infosys Ltd.**, Bengaluru, India · February 2022 – July 2023
-- **Former Student Member — American Physical Society (APS)**
+**American Physical Society (APS)**
+- Former Student Member · Member since 30 November 2021.
+- Student Ambassador · July 2020 – January 2023.
 
-## Writing & Curiosity
+## Publications
 
-I enjoy writing about scientific ideas, the connections between physics and everyday phenomena, and questions that sit at the boundaries of science, technology and philosophy.
+- **Bit By Bit: The Quantum Science Behind Memory Management**
+- **The Empowered Mind: A Transformative Psychological Interpretation of Hindu Philosophy on Self-Control and Self-Improvement**
+- **The Bells Call: Echoes Through Time and Technology**
+- **Bit By Bit: The Quantum Science Behind Computer Science**
 
-**[Read my writing on Medium →](https://ks-kaval.medium.com/)**
+[Read my writing on Medium →](https://ks-kaval.medium.com/)
+
+## Certifications
+
+- Python for Data Science — Python 101 for Data Science, Cognitive Class / IBM Developer Skills Network
+- Quantium — Software Engineering Job Simulation, Forage
+- Certified Data Scientist
+- Introduction to Programming Using Python
+- Certified Forage and Grassland Professional (CFGP)
+
+<sub>Issuer and completion dates are included only where specified in the supplied profile or resume.</sub>
 
 ---
 
