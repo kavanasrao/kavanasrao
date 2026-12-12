@@ -84,6 +84,8 @@ I am interested in physics-led research and development, materials science, semi
 - Technical documentation, defect tracking and traceable records
 - Clear technical explanation and communication of complex scientific concepts
 
+**LinkedIn top skills:** Software Infrastructure Engineering · Internet Software
+
 ## Experience
 
 ### Freelance Python Developer · Self-employed
