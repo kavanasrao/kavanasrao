@@ -1,50 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-  <title id="title">Scientific software engineering, applied physics and scientific computing</title>
-  <desc id="desc">A dark navy scientific banner with a cyan crystal lattice and atomic orbital illustration.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Applied physics and scientific computing</title>
+  <desc id="desc">A deep forest-green scientific banner with a restrained crystallographic unit-cell illustration.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#071525"/>
-      <stop offset="0.55" stop-color="#102b43"/>
-      <stop offset="1" stop-color="#071525"/>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071C17"/>
+      <stop offset="0.58" stop-color="#123D32"/>
+      <stop offset="1" stop-color="#071C17"/>
     </linearGradient>
-    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#67e8f9"/>
-      <stop offset="1" stop-color="#38bdf8"/>
-    </linearGradient>
-    <radialGradient id="orb">
-      <stop offset="0" stop-color="#a5f3fc" stop-opacity=".35"/>
-      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    <radialGradient id="softGlow">
+      <stop offset="0" stop-color="#347D70" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#347D70" stop-opacity="0"/>
     </radialGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#8EBFA8" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
   </defs>
-  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
-  <circle cx="980" cy="150" r="190" fill="url(#orb)"/>
-  <g opacity=".17" stroke="#a5f3fc" stroke-width="1">
-    <path d="M0 52H1200M0 104H1200M0 156H1200M0 208H1200M0 260H1200"/>
-    <path d="M80 0V320M160 0V320M240 0V320M320 0V320M400 0V320M480 0V320M560 0V320M640 0V320M720 0V320M800 0V320M880 0V320M960 0V320M1040 0V320M1120 0V320"/>
-  </g>
-  <g transform="translate(945 160)" fill="none" stroke="url(#glow)" stroke-width="2.2" opacity=".9">
-    <ellipse rx="150" ry="55" transform="rotate(28)"/>
-    <ellipse rx="150" ry="55" transform="rotate(-28)"/>
-    <ellipse rx="150" ry="55" transform="rotate(90)"/>
-    <circle r="8" fill="#a5f3fc" stroke="none"/>
-    <circle cx="135" cy="0" r="5" fill="#67e8f9" stroke="none"/>
-    <circle cx="-70" cy="-102" r="4" fill="#67e8f9" stroke="none"/>
-    <circle cx="0" cy="150" r="4" fill="#67e8f9" stroke="none"/>
-  </g>
-  <g stroke="#67e8f9" stroke-width="1.5" opacity=".42" fill="none">
-    <path d="M790 62l42 24 42-24 42 24 42-24 42 24 42-24"/>
-    <path d="M790 110l42 24 42-24 42 24 42-24 42 24 42-24"/>
-    <path d="M832 86v48m42-72v72m42-48v48m42-72v72m42-48v48"/>
-  </g>
-  <g fill="#dff8ff" opacity=".8">
-    <circle cx="720" cy="60" r="2"/><circle cx="760" cy="240" r="2"/><circle cx="1105" cy="50" r="2"/><circle cx="1150" cy="250" r="2"/>
-    <circle cx="690" cy="190" r="1.5"/><circle cx="1080" cy="290" r="1.5"/><circle cx="860" cy="275" r="1.5"/>
-  </g>
+
+  <rect width="1200" height="300" rx="22" fill="url(#background)"/>
+  <rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+  <ellipse cx="950" cy="148" rx="255" ry="210" fill="url(#softGlow)"/>
+
   <g font-family="Arial, Helvetica, sans-serif">
-    <text x="76" y="112" font-size="19" letter-spacing="4" fill="#7dd3fc">SCIENTIFIC SOFTWARE · APPLIED PHYSICS</text>
-    <text x="72" y="182" font-size="62" font-weight="700" fill="#f0f9ff">KAVANA S.</text>
-    <text x="76" y="224" font-size="23" fill="#c5d9e8">Scientific Computing  |  Python  |  Materials Physics</text>
-    <path d="M76 254H515" stroke="#38bdf8" stroke-width="3" opacity=".8"/>
-    <text x="76" y="282" font-size="15" letter-spacing="2" fill="#94a3b8">PHYSICAL MODELS · NUMERICAL METHODS · SCIENTIFIC SOFTWARE</text>
+    <text x="76" y="104" fill="#8EBFA8" font-size="17" letter-spacing="3.4">APPLIED PHYSICS · SCIENTIFIC COMPUTING</text>
+    <text x="74" y="164" fill="#F6F8FA" font-size="43" font-weight="600" letter-spacing="1.1">PHYSICAL MODELS</text>
+    <text x="76" y="202" fill="#D5E7DD" font-size="21">Numerical methods · Materials · Scientific software</text>
+    <path d="M76 232H480" stroke="#8EBFA8" stroke-width="2" opacity=".8"/>
+    <text x="76" y="263" fill="#A9C9B8" font-size="12" letter-spacing="2.1">STRUCTURE  /  COMPUTATION  /  VERIFICATION</text>
+  </g>
+
+  <g transform="translate(875 148)" fill="none" stroke="#8EBFA8" stroke-width="2.1" opacity=".88">
+    <path d="M-78 25L45 25L45 -66L-78 -66Z"/>
+    <path d="M-78 25L-30 65L93 65L45 25"/>
+    <path d="M-30 65V-26L93 -26V65"/>
+    <path d="M-78 -66L-30 -26L93 -26"/>
+    <path d="M45 -66L93 -26"/>
+    <path d="M-30 -26L-30 65"/>
+    <path d="M-78 25L-30 65"/>
+    <path d="M45 25L93 65"/>
+  </g>
+
+  <g fill="#F6F8FA" stroke="#347D70" stroke-width="2">
+    <circle cx="797" cy="173" r="5"/>
+    <circle cx="920" cy="173" r="5"/>
+    <circle cx="920" cy="82" r="5"/>
+    <circle cx="797" cy="82" r="5"/>
+    <circle cx="845" cy="213" r="5"/>
+    <circle cx="968" cy="213" r="5"/>
+    <circle cx="968" cy="122" r="5"/>
+    <circle cx="845" cy="122" r="5"/>
+  </g>
+  <g fill="#8EBFA8" opacity=".65">
+    <circle cx="1080" cy="57" r="2"/>
+    <circle cx="1108" cy="238" r="2"/>
+    <circle cx="748" cy="55" r="1.7"/>
+    <circle cx="715" cy="244" r="1.7"/>
+    <circle cx="1043" cy="274" r="1.7"/>
   </g>
 </svg>
