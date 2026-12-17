@@ -1,131 +1,91 @@
-<!-- KAVANA S. | Scientific Software Engineering & Applied Physics -->
+<!-- Professional profile: scientific software engineering and applied physics. -->
 
 <div align="center">
-  <img src="assets/physics-banner.svg" alt="Kavana S. — Applied Physics and Scientific Computing" width="100%" />
-
-  <h1>KAVANA S.</h1>
-  <h3>SCIENTIFIC SOFTWARE ENGINEER · APPLIED PHYSICS · SCIENTIFIC COMPUTING</h3>
-  <p><strong>Scientific Software Engineer | Applied Physics · Scientific Computing · Python</strong></p>
-  <p>Connecting physical models, numerical methods and reliable scientific software.</p>
-
-  <a href="https://kavana-s-physics.hatchable.site"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-355B4A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://kavana-s-physics.hatchable.site/cv/"><img src="https://img.shields.io/badge/CURRICULUM_VITAE-View-8B7355?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Curriculum Vitae" /></a>
-  <a href="https://www.linkedin.com/in/kavana-s-0759b3175/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://ks-kaval.medium.com/"><img src="https://img.shields.io/badge/MEDIUM-Read-222222?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-</div>
-
----
-
-## Professional Summary
-
-Scientific Software Engineer with an **M.Sc. in Solid-State Physics** and professional experience since 2022 in software development, backend engineering, software testing and AI code evaluation. I built and deployed **PHYSICA-X**, a computational physics platform for crystal structure modelling and powder X-ray diffraction analysis, supported by **32 passing automated tests**.
-
-My work sits at the intersection of applied physics and software engineering: developing backend services, testing and debugging software, evaluating AI-generated code, and translating scientific and technical requirements into structured computational workflows. My academic foundation includes solid-state and condensed matter physics, quantum mechanics, electromagnetism, optics and semiconductor physics.
-
-I am interested in scientific software, computational materials analysis and technologies where physical understanding and reliable computation meet. I am open to international relocation.
-
-## Featured Projects
-
-### PHYSICA-X — Computational Materials Analysis
-**2026 – Present · Independent scientific software project**
-
-Designed and deployed a computational physics platform using Python, FastAPI, Next.js and Render. The application integrates interactive 3D crystal visualisation and scientific plots.
-
-- Implemented crystal geometry modelling, lattice parameters, reciprocal lattice vectors, isotropic strain and support for a restricted subset of Crystallographic Information Files (CIF).
-- Developed powder X-ray diffraction (PXRD) simulations using Bragg’s law, pseudo-Voigt peak fitting, background modelling, residual analysis and conditional parameter uncertainty estimation.
-- Validated computational methods against analytical Bragg angles and reciprocal-lattice invariants.
-- The current resume records **32 passing automated tests** covering scientific calculations and API functionality.
-
-**[Launch PHYSICA-X](https://physica-x.onrender.com/)** · **[Open source repository](https://github.com/kavanasrao/PHYSICA_X)**
-
-### Planck’s Radiation Simulation and Data Analysis
-**Independent computational physics project**
-
-- Modelled black-body radiation across wavelengths and temperatures using Planck’s radiation law and Python.
-- Applied regression analysis, curve fitting and residual visualisation.
-- Used MySQL-based scientific data storage.
-
-**[View repository](https://github.com/kavanasrao/planck-law-data-regression)**
-
-## Technical Skills
-
-| Area | Skills |
-|---|---|
-| **Scientific Computing** | Python, NumPy, SciPy, Pandas, Matplotlib, numerical modelling, scientific visualisation |
-| **Applied Physics** | Solid-State Physics, Condensed Matter Physics, Quantum Mechanics, Electromagnetism, Optics, Semiconductor Physics (academic knowledge) |
-| **Materials Characterisation** | X-ray Diffraction (supervised laboratory experience); SEM, spectroscopy and optical microscopy (academic exposure) |
-| **Computational Methods** | Crystal structure modelling, CIF geometry, powder XRD, reciprocal lattice, numerical simulation, peak fitting |
-| **Data Analysis** | Statistics, probability, regression analysis, curve fitting, residual analysis, parameter uncertainty estimation |
-| **Programming** | Python, Java, SQL, Bash; C/C++ (academic experience) |
-| **Backend Development** | FastAPI, REST APIs, API development, PostgreSQL, MySQL, database modelling |
-| **Software Validation & AI** | Software testing, functional validation, debugging, root-cause analysis, AI code evaluation, RLHF |
-| **Tools & Platforms** | Git, GitHub, Linux, Docker, LaTeX, Render |
-
-## Professional Experience
-
-### Freelance Backend Engineer — Nutmeals
-**July 2026 – Present · Independent e-commerce client project · Remote**
-
-- Developing an e-commerce backend using Python, FastAPI, PostgreSQL and Docker, integrating application logic with structured database models.
-- Implementing REST APIs across five functional areas: authentication, product management, inventory, shopping carts and order processing.
-- Designing database models, input validation and error-handling workflows to support reliable backend functionality.
-
-### Software Engineer for AI Training Data — G2i
-**July 2023 – July 2026 · Project-based AI training and code evaluation**
-
-- Evaluated and debugged AI-generated Python code across application and banking-related scenarios, identifying runtime errors, logical inconsistencies and incorrect outputs.
-- Assessed functional correctness, computational logic and code quality through structured technical evaluation, software testing and defect analysis.
-- Produced corrective technical feedback for Reinforcement Learning from Human Feedback (RLHF) workflows, supporting refinement of AI-generated software solutions.
-
-### Systems Engineer — Infosys Ltd.
-**February 2022 – July 2023 · Bengaluru, Karnataka, India**
-
-- Completed professional technical training in Java and MySQL and supported enterprise backend application workflows.
-- Investigated software defects, application errors and technical issues across interconnected system components through systematic troubleshooting.
-- Documented technical findings and collaborated with quality and operations teams to support issue tracking and resolution.
-
-## Education
-
-### M.Sc. Physics — Solid-State Physics
-**2019 – 2021 · JSS College, University of Mysuru · Mysuru, Karnataka, India**  
-**CGPA: 7.6**
-
-- Conducted supervised X-ray diffraction laboratory work, including sample preparation, measurements, experimental data collection and interpretation.
-- Performed scientific experiments and experimental data analysis; prepared laboratory reports using LaTeX.
-- Academic knowledge includes solid-state physics, semiconductor physics, quantum mechanics, spectroscopy and electromagnetism.
-
-### B.Sc. Physics, Chemistry and Mathematics
-**2016 – 2019 · Sahyadri Science College (Autonomous), Kuvempu University · Shivamogga, India**  
-**CGPA: 8.0**
-
-**Undergraduate Research Dissertation:** *Fiber Optic Technology and Its Applications* (2018–2019)
-
-- Investigated fibre-optic technology and its applications in optical systems and medical endoscopy.
-- Studied light propagation, total internal reflection and optical signal transmission in fibre-optic systems.
-
-## Professional Development & Scientific Engagement
-
-### American Physical Society (APS) — Student Ambassador
-**2019 – 2022**
-
-### Scientific Webinars and Online Learning
-- **Characterization Techniques for Nanomaterials** — Department of Physics, The National Institute of Engineering, Mysuru; TEQIP-3 sponsored webinar, June 2020.
-- **Obstructing the Sun – Chasing Solar Eclipses** — Vidyavardhaka College of Engineering, in association with Mysuru Astronomical Society, July 2020.
-
-## Languages
-
-- **English:** Fluent
-- **Hindi:** Intermediate
-- **Sanskrit:** Basic
-- **German:** Beginner
-
----
-
-<div align="center">
-  <h3>Applied physics · Scientific computation · Evidence-driven engineering</h3>
+  <img src="assets/physics-banner.svg" alt="Forest-green scientific banner with a crystallographic unit-cell illustration" width="100%" />
+  <h1>Kavana S</h1>
+  <p><strong>Physicist | Scientific Software Engineer</strong></p>
+  <p>Applied Physics · Scientific Computing · Computational Materials Analysis</p>
   <p>
-    <a href="https://kavana-s-physics.hatchable.site">Portfolio</a> ·
+    <a href="https://kavana-s-physics.hatchable.site/">Portfolio</a> ·
     <a href="https://www.linkedin.com/in/kavana-s-0759b3175/">LinkedIn</a> ·
-    <a href="https://physica-x.onrender.com/">PHYSICA-X</a>
+    <a href="https://github.com/kavanasrao/PHYSICA_X">PHYSICA-X</a> ·
+    <a href="mailto:kavana.s.kaval@gmail.com">Contact</a>
   </p>
 </div>
+
+## About Me
+
+I am a physicist with an M.Sc. in Solid-State Physics and a professional background in software engineering. I am interested in how microscopic structure and interactions determine the observable properties of materials.
+
+My approach begins by asking what a mathematical model represents, which assumptions it makes and which physical parameters govern its behaviour. I translate that reasoning into computational workflows, then examine numerical results, investigate unexpected behaviour and document limitations. Software engineering has strengthened this approach by making scientific assumptions and calculations explicit, testable and reproducible.
+
+My work brings together applied physics, scientific computing, computational materials analysis and practical software development.
+
+## Scientific and Engineering Interests
+
+| Domain | Areas of interest |
+|---|---|
+| Applied physics | Solid-state physics, condensed matter, semiconductor physics and optics |
+| Computational materials | Crystal structures, lattice geometry, diffraction and material modelling |
+| Scientific computing | Numerical methods, mathematical modelling, simulation and scientific visualisation |
+| Measurement and verification | Scientific data analysis, metrology, measurement systems and model validation |
+| Software engineering | Python applications, backend APIs, debugging, testing and automation |
+| Emerging research interests | Quantum systems and advanced scientific instrumentation |
+
+These are areas of interest; they should not be read as claims of professional specialisation in every listed field.
+
+## Featured Scientific Work
+
+### [PHYSICA-X — Computational Materials Analysis](https://github.com/kavanasrao/PHYSICA_X)
+
+An independent scientific software project for exploring crystallographic geometry and powder X-ray diffraction through numerical computation and interactive visualisation.
+
+The implemented core includes:
+
+- Crystal geometry, a built-in silicon reference structure, a supported subset of CIF input, reciprocal-lattice calculations and isotropic strain.
+- Powder diffraction calculations, single-wavelength scan fitting, pseudo-Voigt peak profiles, background and residual analysis, and conditional local uncertainty estimates.
+- Caglioti calibration and size/strain analysis, alongside research-design workflows for parameter sweeps and Monte Carlo uncertainty propagation.
+- A five-role, one-pass deterministic investigation workflow with typed evidence records and independent numerical checks; these are workflow roles, not autonomous LLM agents.
+
+The application uses a Python scientific backend and a Next.js interface. [Open the live application](https://physica-x.onrender.com/).
+
+**Verification and scope:** The repository's implementation log dated 16 December 2026 records 59 passing Python tests, 11 browser integration tests, a successful production build and strict TypeScript checks. These results are documented project checks, not a claim of experimental instrument validation. The QUANTUM, SPECTRA, DEFECT, DIMENSION, INFERENCE and KNOWLEDGE routes remain foundation examples rather than complete research engines.
+
+### [Black-Body Radiation Modelling and Numerical Analysis](https://github.com/kavanasrao/planck-law-data-regression)
+
+An academic computational study using Planck's radiation law to calculate wavelength- and temperature-dependent black-body spectra, store calculated values in MySQL, and explore regression and visualisation workflows. The generated values are theoretical calculations, not experimental measurements.
+
+## Technical Toolkit
+
+| Category | Technologies and methods |
+|---|---|
+| Programming and data | Python, SQL, Bash, Java; C/C++ (academic experience) |
+| Scientific libraries | NumPy, SciPy, Pandas, Matplotlib |
+| Numerical methods | Modelling, regression, curve fitting, residual analysis and local uncertainty estimation |
+| Materials computation | Crystal geometry, reciprocal lattice, CIF geometry and powder XRD |
+| Backend engineering | FastAPI, REST APIs, PostgreSQL and MySQL |
+| Engineering practice | Automated testing, debugging, root-cause analysis and technical documentation |
+| Development tools | Linux, Git, GitHub, Docker, LaTeX and Render |
+| Laboratory background | Supervised X-ray diffraction laboratory work; academic exposure to SEM, spectroscopy and optical microscopy |
+
+## Current Development
+
+I am extending PHYSICA-X's Research Studio, including specimen and model-dependency records, strain and parameter sweeps, and Monte Carlo propagation of strain and wavelength uncertainty into Bragg peak positions. Current development also focuses on making the boundary between implemented calculations, illustrative examples and planned research modules explicit.
+
+A key next step is comparison with suitable measured reference data. Until that work is completed, analytical and synthetic verification should not be confused with experimental validation.
+
+## Professional Background
+
+- **Software engineering:** Professional experience at Infosys involving enterprise application support, technical troubleshooting, defect analysis, testing and documentation, complemented by independent Python backend development.
+- **AI code evaluation:** Project-based work with G2i evaluating AI-generated Python code, investigating incorrect implementations and providing structured technical feedback.
+- **Academic foundation:** M.Sc. Physics (Solid-State Physics); B.Sc. Physics, Chemistry and Mathematics. Former Student Ambassador, American Physical Society.
+
+## Connect
+
+- [Portfolio](https://kavana-s-physics.hatchable.site/)
+- [LinkedIn](https://www.linkedin.com/in/kavana-s-0759b3175/)
+- [GitHub repositories](https://github.com/kavanasrao)
+- [PHYSICA-X application](https://physica-x.onrender.com/)
+- [Email](mailto:kavana.s.kaval@gmail.com)
+
+Open to scientific software engineering, computational physics, applied research and interdisciplinary engineering opportunities worldwide.
