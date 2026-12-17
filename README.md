@@ -45,6 +45,7 @@ The implemented core includes:
 - Crystal geometry, a built-in silicon reference structure, a supported subset of CIF input, reciprocal-lattice calculations and isotropic strain.
 - Powder diffraction calculations, single-wavelength scan fitting, pseudo-Voigt peak profiles, background and residual analysis, and conditional local uncertainty estimates.
 - Caglioti calibration and size/strain analysis, alongside research-design workflows for parameter sweeps and Monte Carlo uncertainty propagation.
+- A five-role, one-pass deterministic investigation workflow with typed evidence records and independent numerical checks; these are workflow roles, not autonomous LLM agents.
 
 The application uses a Python scientific backend and a Next.js interface. [Open the live application](https://physica-x.onrender.com/).
 
